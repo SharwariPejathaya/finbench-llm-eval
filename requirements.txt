@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+python-dotenv
+groq
+google-generativeai
+tqdm
+matplotlib
